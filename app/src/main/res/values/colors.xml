@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 🌸 Primary UI -->
+    <color name="pinkPrimary">#FF8FA3</color>
+    <color name="pinkDark">#FF5D7A</color>
+    <color name="pinkBg">#FFF5F7</color>
+    <color name="pinkAccent">#FFB6B9</color>
+
+    <!-- 🤍 Surfaces -->
+    <color name="white">#FFFFFF</color>
+
+    <!-- 🖤 Text -->
+    <color name="text_dark">#1F1F1F</color>
+    <color name="text_medium">#5F5F5F</color>
+
+    <!-- optional -->
+    <color name="black">#000000</color>
+
+</resources>

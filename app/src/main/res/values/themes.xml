@@ -1,0 +1,14 @@
+<resources>
+
+    <style name="Theme.RecipeFinder" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/pinkPrimary</item>
+        <item name="colorPrimaryVariant">@color/pinkDark</item>
+        <item name="colorSecondary">@color/pinkDark</item>
+
+        <item name="android:statusBarColor">@color/pinkPrimary</item>
+        <item name="android:navigationBarColor">@color/pinkPrimary</item>
+
+    </style>
+
+</resources>
